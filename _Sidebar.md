@@ -1,6 +1,6 @@
 What is on this sidebar?
 
-Let's find out and see
+[AREA ENEMY](https://github.com/azukig/red-bean-test/wiki/AREA-ENEMY-DESCRIPTION)
 
 space
 
